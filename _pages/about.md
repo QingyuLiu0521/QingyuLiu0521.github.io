@@ -14,6 +14,7 @@ My research interests are in **speech**, **generative models**, **machine learni
 
 - Text to Speech
 - Speech Translation
+- Mechanistic Interpretability of Large Audio Language Models (LALMs)
 
 **~~I'm a Manchester United fanatic, and my dream is to see them conquer the Premier League once more. Feel free to reach out if you want to talk footy!~~ Manchester United always let their loyal fans down.**
 
